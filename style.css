@@ -1,0 +1,26 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+}
+
+.logo {
+    background-image: url(https://id.pinterest.com/pin/29766047532578737/);
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-img {
+    background-image: url(https://i.pinimg.com/736x/e0/6b/53/e06b5341f7406281cce83af35cc736cc.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+aside {
+    align-content: center;
+    justify-items: center;
+}

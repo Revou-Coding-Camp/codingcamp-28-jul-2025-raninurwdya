@@ -5,7 +5,79 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
+<link rel="stylesheet" href="css/style.css">
+
 <body>
+    <header class="main header p-[6px]">
+       <div class ="logo rounded">
+            <img src="https://i.pinimg.com/736x/e0/6b/53/e06b5341f7406281cce83af35cc736cc.jpg" alt="Logo" class="w-10 h-8">
+
+    <nav>
+        <a class="border rounded-[4px] px-[8px] py-[4px]" href="#home">Home</a>
+        <a class="border rounded-[4px] px-[8px] py-[4px]" href="#our-profile">Our Profile</a>
+        <a class="border rounded-[4px] px-[8px] py-[4px]" href="#portfolio">Portfolio</a>
+        <a class="border rounded-[4px] px-[8px] py-[4px]" href="#message-us">Message Us</a>
+
+    </nav>
+    </header>
+
+    <hr/>
+
+    <main>
+<section class="p-[16px]" id="home">
+        <h1>Welcome to Our Website</h1>
+        <p>We are loved.</p>
+        <div class="bannner-img"> </div>
+        <img src="https://i.pinimg.com/736x/bd/a8/65/bda865cab7b445e932e4e1b2377cdf46.jpg" alt="Banner Image" class="w-full h-auto">
+
+</selection>
+
+<hr/>
+
+<section class="p-[16px] h-[500px]" id="our-profile"> 
+    <h1 class="Our Profile"> </h1>
+    <p class="Learn more about our team"> </p>
+</section>
+
+<hr/>
+
+<section class="p-[16px] min-h-[500px]" id="portfolio">
+            <h1 class="text-[24px] font-bold">Portfolio</h1>
+            <p class="text-[16px]">Check out our work and projects.</p>
+            <p class="text-[10px]">Here is a sample image of our work and projects:</p>
+            <img src="https://i.pinimg.com/736x/f0/10/a4/f010a4843f21c541e88209b0f31c8dd1.jpg" alt="projects image" class="w-[10px] h-[16px]">
+        </section>
+
+        <hr />
+
+<section class="p-[16px] min-h-[500px]" id="message-us">
+            <h1 class="text-[24px] font-bold">Message Us</h1>
+            <p class="text-[16px]">Feel free to reach out with any questions or comments.</p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" class="border rounded-[4px] px-[8px] py-[4px]">
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" class="border rounded-[4px] px-[8px] py-[4px]" type="button" onclick="validateform()">
+                <br>
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" class="border rounded-[4px] px-[8px] py-[4px]"></textarea>
+                
+                <button type="submit" class="border rounded-[4px] px-[8px] py-[4px]">Send Message</button>
+            </form>
+</section>
+    </main>
+
+    <hr/>
+<footer class="p-[16px]">
+    <p>&copy; 2023 Magic Dice Company. All rights reserved.</p>
+
+</footer>
+
+<script src="js/script.js"> </script>
     
 </body>
+    
 </html>
